@@ -1,0 +1,10 @@
+requests
+TA-Lib
+numpy
+matplotlib
+pandas
+mplfinance
+flask
+sqlalchemy
+timing
+flask_sqlalchemy_session

@@ -1,0 +1,122 @@
+{
+  "BTC/USDC|1d": {
+    "last_state": "ACTIVE",
+    "last_tp": 63935.704346106766,
+    "last_sl": 78000.99878467189,
+    "last_alert_ts": 1770594212.340765
+  },
+  "ETH/USDC|1d": {
+    "last_state": "ACTIVE",
+    "last_tp": 1682.0566393987692,
+    "last_sl": 2056.108032721477,
+    "last_alert_ts": 1771981917.123444
+  },
+  "ADA/USDC|1d": {
+    "last_state": "ACTIVE",
+    "last_tp": 0.23409310383012336,
+    "last_sl": 0.3128682754038519,
+    "last_alert_ts": 1770626026.263388
+  },
+  "SOL/USDC|1d": {
+    "last_state": "ACTIVE",
+    "last_tp": 74.78189547685328,
+    "last_sl": 101.57372542777605,
+    "last_alert_ts": 1770625100.695678
+  },
+  "XRP/USDC|1d": {
+    "last_state": "ACTIVE",
+    "last_tp": 1.2356601135471865,
+    "last_sl": 1.6621078637433762,
+    "last_alert_ts": 1770632730.5362308
+  },
+  "LTC/USDC|4h": {
+    "last_state": "ACTIVE",
+    "last_tp": null,
+    "last_sl": null,
+    "last_alert_ts": 1770927234.940213
+  },
+  "SUI/USDC|1d": {
+    "last_state": "ACTIVE",
+    "last_tp": 0.8158157457676726,
+    "last_sl": 1.159641105078793,
+    "last_alert_ts": 1770625314.254116
+  },
+  "ETH/BTC|1d": {
+    "last_state": "ACTIVE",
+    "last_tp": 0.028184881805355368,
+    "last_sl": 0.03154014183357356,
+    "last_alert_ts": 1770595271.1846101
+  },
+  "ADA/BTC|1d": {
+    "last_state": "ACTIVE",
+    "last_tp": 4.47553258130014e-06,
+    "last_sl": 3.957360902439832e-06,
+    "last_alert_ts": 1771114513.0225852
+  },
+  "SOL/BTC|1d": {
+    "last_state": "ACTIVE",
+    "last_tp": 0.0011576841152472796,
+    "last_sl": 0.0013301990617032645,
+    "last_alert_ts": 1770622752.8674471
+  },
+  "ADA/USDC|4h": {
+    "last_alert_ts": 1770638426.6622431,
+    "last_state": "ACTIVE",
+    "last_tp": null,
+    "last_sl": null
+  },
+  "SUI/USDC|4h": {
+    "last_alert_ts": 1770912138.382874,
+    "last_state": "ACTIVE",
+    "last_tp": null,
+    "last_sl": null
+  },
+  "SOL/BTC|4h": {
+    "last_alert_ts": 1770552247.907124,
+    "last_state": "ACTIVE",
+    "last_tp": null,
+    "last_sl": null
+  },
+  "XRP/USDC|4h": {
+    "last_state": "ACTIVE",
+    "last_tp": null,
+    "last_sl": null,
+    "last_alert_ts": 1770638427.015455
+  },
+  "LTC/USDC|1d": {
+    "last_state": "ACTIVE",
+    "last_tp": 48.08941988234235,
+    "last_sl": 62.14869614118918,
+    "last_alert_ts": 1770626098.086158
+  },
+  "ETH/USDC|4h": {
+    "last_alert_ts": 1771905613.055512,
+    "last_state": "ACTIVE",
+    "last_tp": 1796.3424444165905,
+    "last_sl": 1887.232088933455
+  },
+  "SOL/USDC|4h": {
+    "last_alert_ts": 1770796873.2004402,
+    "last_state": "ACTIVE",
+    "last_tp": null,
+    "last_sl": null
+  },
+  "ADA/BTC|4h": {
+    "last_alert_ts": 1771531267.824167,
+    "last_state": "ACTIVE",
+    "last_tp": null,
+    "last_sl": null
+  },
+  "ETH/BTC|4h": {
+    "last_alert_ts": 1770710421.7006779,
+    "last_state": "ACTIVE",
+    "last_tp": null,
+    "last_sl": null
+  },
+  "BTC/USDC|4h": {
+    "last_alert_ts": 1770638426.20292,
+    "last_state": "ACTIVE",
+    "last_tp": null,
+    "last_sl": null
+  }
+}
